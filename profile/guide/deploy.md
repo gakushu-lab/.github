@@ -50,4 +50,4 @@ HTML などの静的ファイルだけを置く場合は、3、4、6-11 〜 6-14
 14. Cache policy は `CachingDisabled`、Origin request policy は `AllViewerExceptHostHeader` → Create behavior
 
 ## 7. URL を付ける ([6](https://github.com/gakushu-lab/.github/blob/main/profile/README.md#アプリのデプロイ手順))
-1. 6 の distribution → Settings → Route domains to CloudFront → 自動で設定する。ダイアログは何も表示せずに閉じるが、それで設定できている
+1. 6 の distribution → Settings → Route domains to CloudFront → Set up routing automatically -> 自動で設定してくれる。
